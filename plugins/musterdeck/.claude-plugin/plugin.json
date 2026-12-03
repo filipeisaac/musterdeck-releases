@@ -1,6 +1,6 @@
 {
   "name": "musterdeck",
-  "version": "1.0.32",
+  "version": "1.0.33",
   "description": "Install and maintain MusterDeck, use its Artifact Center, and author Crew themes for it",
   "author": {
     "name": "MusterDeck"
@@ -12,5 +12,5 @@
     "claude-code",
     "sessions"
   ],
-  "contentHash": "3c7a7a128ab554ea99e27b6d8b70f2f737f6821d073d56015a3b5c610d42755e"
+  "contentHash": "ff8697ae74b0bdc9fb04612418dd3b9ffd06ea17b765d0eb076b9a4a72207e9c"
 }

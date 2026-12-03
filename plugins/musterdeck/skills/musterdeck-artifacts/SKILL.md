@@ -46,6 +46,11 @@ When both are available:
   page several people use at once (shared rows, presence, roles). MusterDeck copies every
   claude.ai page a session publishes into its own Artifact Center as well, so nothing is lost
   either way, and a copied page that uses the abilities below works here too.
+- **A copied claude.ai page is Live** (MusterDeck 1.0.619 and later): MusterDeck keeps it the same
+  in both places, as the account that published it. So revising the copy with `artifact_publish`
+  (its id) also publishes that version to claude.ai, and a change made on claude.ai arrives as a
+  new version here. Do not republish the same page through the `Artifact` tool as well. When the
+  user has turned Live off for it, or it is paused, `artifact_read` shows it in `live`.
 
 ## Publishing a page
 
